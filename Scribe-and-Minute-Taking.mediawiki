@@ -1,0 +1,17 @@
+We use IRC for scribing and minute taking. People who use IRC often may download an [https://www.w3.org/Project/IRC/#Client IRC client].
+
+If you are using IRC only for this meeting and do not want to use a client, you can connect to our channel using your browser by following the link to our [https://irc.w3.org/?channels=#pdf-aam PDF AAM IRC channel]
+
+=== IRC and Scribing Tips ===
+
+When you join IRC, indicate that you are attending the meeting by typing: <br>'''present+'''<br> and the bots will create a list of attendees based on everybody's present+
+
+Daniel will set the necessary bots and put the agenda in the channel before the meeting starts. If the scribe wants to check the agenda, they can type: <br>'''zakim, agenda?'''<br> and zakim will return all the recorded agenda items
+
+* To set yourself as scribe type <br>'''scribe: ''Your IRC Nickname'''''
+* To record what is being said, type the name of the person speaking, a colon, a space, and a summary of what he/she said<br>'''John: I like this approach.'''
+* If the speaker continues to speak after you recorded the first part of what he/she said, you can use three dots (...) and continue to write what they say<br>'''... and I am very glad that you mentioned it'''.<br>The bots are smart enough to still attribute this to the person speaking without you having to enter his/her name
+* To get to the next agenda item, type<br>'''zakim, take up next'''<br>and zakim will print the agenda item it has taken up
+* To take up a specific agenda item (for example item 4), type<br>'''zakim, take up item 4'''
+* To add an item that is not in the agenda, type <br>'''Topic: Newly added topic'''<br>.
+
